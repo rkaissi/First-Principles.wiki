@@ -1,4 +1,4 @@
-# Welcome to the First Principles wiki!
+# Welcome to the First Principles Wiki!
 
 ## First Principles is an interactive module where the user can freely interact with different types of graphs and their derivatives, such as the three periodic functions, the quadratic parabola, the cubic function, the square root function, both logarithm, and natural logarithm graphs, etc.
 
