@@ -3,3 +3,4 @@ First Principles is an interactive module where the user can freely tinker with 
 
 # How First Principles Calculate the Derivative
 First Principles uses the [three-point method](https://www.youtube.com/watch?v=2OE8ECVNLKo) in order to accurately predict the instantaneous rate of change of the given function. All derivative graphs are affected by the transformations that have been made to the original function and are bound to a certain limit where the graph does not endlessly approach positive or negative infinity.
+/Users/johnseong/Desktop/Screen Shot 2022-02-06 at 5.35.22 PM.png
