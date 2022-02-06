@@ -1,2 +1,5 @@
 # Hola, Senõrita!
 First Principles is an interactive module where the user can freely tinker with different types of graphs and their derivatives, such as the three periodic functions, the quadratic parabola, the cubic function, the square root function, both logarithm, and natural logarithm graphs, etc. Feel free to make any contributions in the future major updates! We will be trying to keep everything up-to-date here as well.
+
+# How First Principles Calculate the Derivative
+First Principles uses the [three-point method](https://www.youtube.com/watch?v=2OE8ECVNLKo) in order to accurately predict the instantaneous rate of change of the given function. All derivative graphs are affected by the transformations that have been made to the original function and is bound to to a certain limit where the graph does not endlessly approach positive or negative infinity.
