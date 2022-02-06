@@ -13,14 +13,7 @@ if (functionType == FunctionType.Power)
     // Differentiate numerically using the centred three-point method
     dyValue = ((transA * (float)(Mathf.Pow(transK * ((xValue + hValue) - transD), power) + transC)) - (transA * (float)(Mathf.Pow(transK * ((xValue - hValue) - transD), power) + transC))) / (hValue * 2);
 }
-// Absolute Value Function
-else if (functionType == FunctionType.Absolute)
-{
-    yValue = transA * (float)(Mathf.Abs(transK * (xValue - transD)) + transC);
 
-    // Differentiate numerically using the centred three-point method
-    dyValue = ((transA * (float)(Mathf.Abs(transK * ((xValue + hValue) - transD)) + transC)) - (transA * (float)(Mathf.Abs(transK * ((xValue - hValue) - transD)) + transC))) / (hValue * 2);
-}
 // Exponential Function
 else if (functionType == FunctionType.Exponential)
 {
@@ -28,36 +21,5 @@ else if (functionType == FunctionType.Exponential)
 
     // Differentiate numerically using the centred three-point method
     dyValue = ((transA * (float)(Mathf.Pow(transK * baseN, ((xValue + hValue) - transD)) + transC)) - (transA * (float)(Mathf.Pow(transK * baseN, ((xValue - hValue) - transD)) + transC))) / (hValue * 2);
-}
-// Square Root Function
-else if (functionType == FunctionType.SquareRoot)
-{
-    yValue = transA * (float)(Mathf.Sqrt(transK * (xValue - transD)) + transC);
-
-    // Differentiate numerically using the centred three-point method
-    dyValue = ((transA * (float)(Mathf.Sqrt(transK * ((xValue + hValue) - transD)) + transC)) - (transA * (float)(Mathf.Sqrt(transK * ((xValue - hValue) - transD)) + transC))) / (hValue * 2);
-}
-
-else if (functionType == FunctionType.Sine)
-{
-    yValue = transA * (float)(Mathf.Sin(transK * (xValue - transD)) + transC);
-
-    // Differentiate numerically using the centred three-point method
-    dyValue = transA * (float)(Mathf.Cos(transK * (xValue - transD)) + transC);
-}
-else if (functionType == FunctionType.Cosine)
-{
-    yValue = transA * (float)(Mathf.Cos(transK * (xValue - transD)) + transC);
-
-    // Differentiate numerically using the centred three-point method
-    dyValue = transA * (float)(Mathf.Sin(transK * (xValue - transD)) + transC);
-}
-// Add the coordinates to the array
-this.points.Add(new Vector2(xValue + gridOrigin.x, yValue + gridOrigin.y));
-
-// Get the differentiated coordinates to another array
-this.dPoints.Add(new Vector2(xValue + gridOrigin.x, dyValue + gridOrigin.y));
-        }
-    }
 }
 ```
