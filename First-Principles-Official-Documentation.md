@@ -1,2 +1,2 @@
-# Before We Begin
+### Before We Begin
 First Principles is an interactive module where the user can freely tinker with different types of graphs and their derivatives, such as the three periodic functions, the quadratic parabola, the cubic function, the square root function, both logarithm, and natural logarithm graphs, etc. Feel free to make any contributions in the future major updates! We will be trying to keep everything up-to-date here as well.
