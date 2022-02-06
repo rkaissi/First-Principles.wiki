@@ -5,17 +5,6 @@ First Principles is an interactive module where the user can freely tinker with 
 First Principles uses the [three-point method](https://www.youtube.com/watch?v=2OE8ECVNLKo) in order to accurately predict the instantaneous rate of change of the given function. All derivative graphs are affected by the transformations that have been made to the original function and are bound to a certain limit where the graph does not endlessly approach positive or negative infinity.
 
 ```c#
-public void ComputeGraph(FunctionType functionType, float transA, float transK, float transC, float transD, int power, int baseN)
-    {
-        Vector2Int gridOrigin = lineRenderer.gridSize / 2;
-
-        for (float i = xStart; i <= xEnd; i += step)
-        {
-            float xValue = i;
-            float yValue = 0;
-
-            float dyValue = 0;
-
             // Power of N Function
             if (functionType == FunctionType.Power)
             {
@@ -71,30 +60,4 @@ public void ComputeGraph(FunctionType functionType, float transA, float transK, 
         }
     }
 }
-
-public enum FunctionType
-{
-    Power, Absolute, Exponential, SquareRoot, Sine, Cosine
-}
-
-/* 
-
-:: Numerical Differentiation Explanation ::
-
-You can't calculate the exact derivative of a function using a computer program (unless you're doing symbolic math... but that's another, way more complicated, topic).
-
-There are several approaches to computing a numerical derivative of a function. The simplest is the centered three-point method:
-
-Take a small number h
-Evaluate  [f(x+h) - f(x-h)] / 2h 
-Voilà, an approximation of f'(x), with only two function evaluations
-Another approach is the centered five-point method:
-
-Take a small number h
-Evaluate [f(x-2h) - 8f(x-h) + 8f(x+h) - f(x+2h)] / 12h
-Voilà, a better approximation of f'(x), but it requires more function evaluations
-
-In this program, we use the relatively simpler approach 'the three-point method.'
-
-*/
 ```
